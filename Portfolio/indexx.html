@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhire Valentin | Frontend Developer</title>
+  <!-- Font Awesome for icons (optional but improves visuals) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/styyle.css">
+</head>
+<body>
+  
+  <header>
+    <nav class="navbar">
+      <div class="logo">mhr<span>.</span></div>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#calculator">Calculator</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="dark-mode-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-content">
+        <img src="Assets/images/young me.png" alt="mhr" class="profile-pic">
+        <h1>Muhire Valentin</h1>
+        <p class="role">Frontend Developer & CS Student</p>
+        <p class="tagline">Building clean, responsive web experiences with a focus on user interaction.</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <div class="bio">
+          <p>I'm a second‑year Computer Science student at the Faculty of Sciences and Information Technology, INES. I'm passionate about frontend development and eager to apply my skills in real‑world projects. My goal is to become a full‑stack developer and contribute to Africa’s tech ecosystem.</p>
+          <p><strong>Program:</strong> Year II, FEB Day Program (2025‑2026)</p>
+          <p><strong>Career goal:</strong> Junior Frontend Developer → Full‑stack Engineer</p>
+        </div>
+        <div class="skills-list">
+          <h3>Core Skills</h3>
+          <ul>
+            <li>Semantic HTML5</li>
+            <li>CSS3 (Flexbox, Grid, Animations)</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Responsive Design</li>
+            <li>Git & GitHub</li>
+            <li>Bootstrap 5</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills (Cards) -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><i class="fab fa-html5"></i><h3>HTML5</h3><div class="progress"><div style="width:100%">100%</div></div></div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>CSS3</h3><div class="progress"><div style="width:85%">85%</div></div></div>
+        <div class="skill-card"><i class="fab fa-js"></i><h3>JavaScript</h3><div class="progress"><div style="width:75%">75%</div></div></div>
+        <div class="skill-card"><i class="fab fa-git-alt"></i><h3>Git</h3><div class="progress"><div style="width:80%">80%</div></div></div>
+        <div class="skill-card"><i class="fab fa-github"></i><h3>GitHub</h3><div class="progress"><div style="width:80%">80%</div></div></div>
+        <div class="skill-card"><i class="fab fa-bootstrap"></i><h3>Bootstrap</h3><div class="progress"><div style="width:70%">70%</div></div></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="Assets/images/weather.jfif" alt="Weather App">
+          <h3>Weather Dashboard</h3>
+          <p><strong>Problem:</strong> Users need quick access to weather forecasts.</p>
+          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, OpenWeather API</p>
+          <a href="https://github.com/yourusername/weather-app" target="_blank">GitHub Repo</a>
+        </article>
+        <article class="project-card">
+          <img src="Assets/images/task.png" alt="Task Manager">
+          <h3>Task Manager</h3>
+          <p><strong>Problem:</strong> Organize daily tasks with local storage persistence.</p>
+          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, LocalStorage</p>
+          <a href="https://github.com/yourusername/task-manager" target="_blank">GitHub Repo</a>
+        </article>
+        <article class="project-card">
+          <img src="Assets/images/port.jfif" alt="Portfolio">
+          <h3>Personal Portfolio (v1)</h3>
+          <p><strong>Problem:</strong> Showcase skills and projects for job applications.</p>
+          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Flexbox, Grid</p>
+          <a href="https://github.com/yourusername/portfolio" target="_blank">GitHub Repo</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive GPA Calculator -->
+    <section id="calculator">
+      <h2>GPA Calculator</h2>
+      <div class="calculator-container">
+        <p>Enter marks for 4 courses (0‑100):</p>
+        <div class="input-group">
+          <label>Course 1: <input type="number" id="mark1" min="0" max="100" value="75"></label>
+          <label>Course 2: <input type="number" id="mark2" min="0" max="100" value="68"></label>
+          <label>Course 3: <input type="number" id="mark3" min="0" max="100" value="82"></label>
+          <label>Course 4: <input type="number" id="mark4" min="0" max="100" value="91"></label>
+        </div>
+        <button id="calculate-gpa" class="btn">Calculate GPA</button>
+        <div class="result" id="gpa-result"></div>
+        <div class="error" id="gpa-error"></div>
+      </div>
+    </section>
+
+    <!-- Downloadable CV Section -->
+    <section id="cv">
+      <h2>Curriculum Vitae</h2>
+      <div class="cv-preview">
+        <h3>Muhire valentin</h3>
+        <p><i class="fas fa-envelope"></i> ug2528162@ines.ac.rw | <i class="fas fa-phone"></i> +250 785235920</p>
+        <hr>
+        <h4>Education</h4>
+        <p><strong>Ines Ruhengeri</strong> – Bachelor’s software Engineering (2025‑2027) | Year II</p>
+        <h4>Technical Skills</h4>
+        <p>HTML5, CSS3, JavaScript, Git, Bootstrap, Responsive Design,python,3D movies</p>
+        <h4>Projects</h4>
+        <p>Weather Dashboard, Task Manager, Personal Portfolio, Trading platform</p>
+      </div>
+      <button id="download-cv" class="btn">Download CV (TXT)</button>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i>ug2528162@ines.ac.rw</p>
+        <p><i class="fas fa-phone"></i> +250 785235920</p>
+        <p><i class="fab fa-linkedin"></i> <a href="#">linkedin.com/in/mhrbanks</a></p>
+        <p><i class="fab fa-github"></i> <a href="#">github.com/mhr-banks</a></p>
+      </div>
+      <form id="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <div class="error-message" id="name-error"></div>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your email">
+        <div class="error-message" id="email-error"></div>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Your message"></textarea>
+        <div class="error-message" id="message-error"></div>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span>Muhire Valentin. All rights reserved.</p>
+  </footer>
+
+  <script src="Java Script/java.js"></script>
+</body>
+</html>
